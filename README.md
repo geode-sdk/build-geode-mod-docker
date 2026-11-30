@@ -15,6 +15,8 @@ name: Build Geode Mod
 
 on:
   push:
+    branches:
+      - '**'
 
 jobs:
   build:
