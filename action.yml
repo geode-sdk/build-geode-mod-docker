@@ -186,6 +186,7 @@ runs:
         cd "${{ inputs.path }}"
         docker run -d \
           --name builder \
+          -e GITHUB_ACTIONS=1 \
           -e "SCCACHE_CACHE_SIZE=${{ inputs.sccache-cache-size }}" \
           -v ./:/src -w /src \
           -v ~/cache/cpm:/cpm-cache \
